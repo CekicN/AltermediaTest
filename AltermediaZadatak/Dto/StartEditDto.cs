@@ -3,6 +3,6 @@
     public class StartEditDto
     {
         public string NewspaperId{ get; set; }
-        public string userEmail{ get; set; }
+        public string UserEmail{ get; set; }
     }
 }

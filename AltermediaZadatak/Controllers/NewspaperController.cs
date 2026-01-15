@@ -29,7 +29,7 @@ namespace AltermediaZadatak.Controllers
         {
             try
             {
-                return Ok(await _mediator.Send(new AddUserCommand(userDto.email)));
+                return Ok(await _mediator.Send(new AddUserCommand(userDto.Email)));
             }
             catch (Exception ex)
             {

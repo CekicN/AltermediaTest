@@ -14,7 +14,7 @@ namespace AltermediaZadatak.Commands.CreateNewpaperCommand
 
         public async Task<string> Handle(CreateNewspaperCommand request, CancellationToken cancellationToken)
         {
-            var user = _context.Users.Where(u => u.Email == request.newspaper.createdByEmail).FirstOrDefault();
+            var user = _context.Users.Where(u => u.Email == request.newspaper.CreatedByEmail).FirstOrDefault();
             if (user == null)
             {
                 throw new Exception("User not found");

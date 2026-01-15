@@ -20,7 +20,7 @@ namespace AltermediaZadatak.Queries.GetAllNewspapersQuery
                Id = np.Id,
                Text = np.Text,
                Title = np.Title,
-               createdByEmail = np.CreatedByUser.Email,
+               CreatedByEmail = np.CreatedByUser.Email,
            }).ToListAsync();
 
             return newspapers;

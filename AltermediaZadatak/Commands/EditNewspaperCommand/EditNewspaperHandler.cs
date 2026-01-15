@@ -14,13 +14,13 @@ namespace AltermediaZadatak.Commands.EditNewspaperCommand
 
         public async Task<string> Handle(EditNewspaperCommand request, CancellationToken cancellationToken)
         {
-            var user = _context.Users.Where(u => u.Email == request.dto.userEmail).FirstOrDefault();
+            var user = _context.Users.Where(u => u.Email == request.dto.UserEmail).FirstOrDefault();
             if (user == null) {
                 throw new Exception("User not found");
             }
 
             var newspaper = _context.Newspapers
-                .Where(npl => npl.Id == request.dto.newspaperId)
+                .Where(npl => npl.Id == request.dto.NewspaperId)
                 .Include(np => np.NewspaperLock)
                 .FirstOrDefault();
 

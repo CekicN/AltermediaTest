@@ -137,3 +137,4 @@ C:\Users\milan\Desktop\Altermedia\AltermediaZadatak\obj\Debug\net9.0\AltermediaZ
 C:\Users\milan\Desktop\Altermedia\AltermediaZadatak\obj\Debug\net9.0\AltermediaZadatak.genruntimeconfig.cache
 C:\Users\milan\Desktop\Altermedia\AltermediaZadatak\obj\Debug\net9.0\ref\AltermediaZadatak.dll
 C:\Users\milan\Desktop\Altermedia\AltermediaZadatak\bin\Debug\net9.0\Npgsql.DependencyInjection.dll
+C:\Users\milan\Desktop\Altermedia\AltermediaZadatak\obj\Debug\net9.0\AltermediaZadatak.sourcelink.json

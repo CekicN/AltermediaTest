@@ -44,7 +44,7 @@ namespace AltermediaZadatak.Commands.StartEditCommand
                     throw new Exception("Newspaper is already locked");
                 }
 
-                var user = _context.Users.Where(u => u.Email == request.startEditDto.userEmail).FirstOrDefault();
+                var user = _context.Users.Where(u => u.Email == request.startEditDto.UserEmail).FirstOrDefault();
                 if (user == null)
                 {
                     throw new Exception("User not found");

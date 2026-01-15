@@ -21,7 +21,7 @@ namespace AltermediaZadatak.Queries.GetNewspaperByIdQuery
                Id = request.id,
                Text = np.Text,
                Title = np.Title,
-               createdByEmail = np.CreatedByUser.Email,
+               CreatedByEmail = np.CreatedByUser.Email,
            }).FirstOrDefaultAsync();
 
             if (newspaper == null)
