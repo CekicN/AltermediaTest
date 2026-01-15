@@ -1,0 +1,6 @@
+@AltermediaZadatak_HostAddress = http://localhost:5145
+
+GET {{AltermediaZadatak_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
